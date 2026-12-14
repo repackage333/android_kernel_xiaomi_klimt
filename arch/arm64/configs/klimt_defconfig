@@ -792,8 +792,8 @@ CONFIG_KUNIT_EXAMPLE_TEST=m
 # CONFIG_KUNIT_DEFAULT_ENABLED is not set
 # CONFIG_RUNTIME_TESTING_MENU is not set
 
-# --- crossxxkernel: KernelSU-Next v3.4.2 + Battery & Network Optimizations ---
-CONFIG_KSU=y
+# --- crossxxkernel: Battery & Network Optimizations (Unrooted / No KernelSU) ---
+# CONFIG_KSU is not set
 # CONFIG_KSU_DEBUG is not set
 CONFIG_WQ_POWER_EFFICIENT_DEFAULT=y
 CONFIG_LTO_CLANG_THIN=y
